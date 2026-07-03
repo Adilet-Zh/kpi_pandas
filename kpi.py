@@ -67,5 +67,3 @@ print('hello')
 
 def func():
     ...
-
-    
