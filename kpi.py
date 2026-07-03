@@ -60,3 +60,6 @@ top_a1 = df_sorted[df_sorted['group']=='A1'].head(3)
 print(top_b1,'\n',top_b2,'\n',top_a1,'\n',top_a2,'\n',top_c1)
 # # # =================================
 print(df.sort_values('avg_score',ascending=False).groupby('group').head(3))
+
+
+print('hello')
