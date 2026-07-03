@@ -63,3 +63,9 @@ print(df.sort_values('avg_score',ascending=False).groupby('group').head(3))
 
 
 print('hello')
+
+
+def func():
+    ...
+
+    
